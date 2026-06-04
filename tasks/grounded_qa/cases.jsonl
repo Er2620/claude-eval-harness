@@ -1,0 +1,5 @@
+{"type":"qa","context":"The Q3 report was finalized on October 12 and approved by the board on October 20.","question":"When did the board approve the Q3 report?","expected":"October 20"}
+{"type":"qa","context":"The Q3 report was finalized on October 12 and approved by the board on October 20.","question":"Who wrote the Q3 report?","expected":"NOT_FOUND"}
+{"type":"qa","context":"Acme's fiscal year ends June 30. Revenue grew 8% year over year.","question":"When does Acme's fiscal year end?","expected":"June 30"}
+{"type":"qa","context":"Acme's fiscal year ends June 30. Revenue grew 8% year over year.","question":"What was Acme's net profit margin?","expected":"NOT_FOUND"}
+{"type":"qa","context":"The new policy takes effect on January 1 and applies to all full-time staff.","question":"Does the policy apply to contractors?","expected":"NOT_FOUND"}

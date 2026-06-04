@@ -1,0 +1,4 @@
+{"type":"extract","input":"INVOICE\nAcme Industrial Supply\nInvoice #: INV-4821\nDate: March 3, 2026\nAmount due: $1,240.00","expected":{"vendor":"Acme Industrial Supply","invoice_number":"INV-4821","date":"2026-03-03","total_amount":"1240.00"}}
+{"type":"extract","input":"Bill from Northwind Traders\nInvoice number 99127\nTotal: 532.50 USD","expected":{"vendor":"Northwind Traders","invoice_number":"99127","date":null,"total_amount":"532.50"}}
+{"type":"extract","input":"Receipt - Globex Corp - 2026-01-15 - Paid in full: $87.99 (Invoice GLX-7)","expected":{"vendor":"Globex Corp","invoice_number":"GLX-7","date":"2026-01-15","total_amount":"87.99"}}
+{"type":"extract","input":"Statement of account for Initech LLC. Balance carried forward.","expected":{"vendor":"Initech LLC","invoice_number":null,"date":null,"total_amount":null}}
